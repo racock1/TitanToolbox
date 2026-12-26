@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue>
+  <catalogueEntries>
+    <categoryEntry id="[STRATAGEM=LINK-ID]" name="Stratagem Hand"/>
+  </categoryEntries>
+  <selectionEntries>
+
+	<!-- Strats here -->
+	
+	<selectionEntry id="[STRAT-A]" name="[MY STRAT NAME]">
+	  <rules>
+	    <rule name="[MY STRAT NAME]">
+		  <description>[THE RULES FOR YOUR STRATAGEM!]</description>
+		</rule>
+	  </rules>
+	  <categoryLinks>
+	    <categoryLink targetId="[STRATAGEM-LINK-ID]"/>
+	  </categoryLinks>
+      <costs>
+        <cost name="Stratagem Points" value="2.0"/>
+      </costs>
+	</selectionEntry>
+	
+	<!-- other Stratagems -->
+	
+  </selectionEntries>
+ </catalogue>
