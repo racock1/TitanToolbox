@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<gameSystem>
+  <categoryEntries>
+    <categoryEntry id="[STRATAGEM-LINK-ID]" name="Stratagem Hand"/>
+	<categoryEntry id="[ALLEGIANCE-LINK-ID]" name="Allegiance"/>
+  </categoryEntries>
+  <sharedSelectionEntries>
+  
+  <!-- Comments -->
+
+    <selectionEntry id="[ALLEGIANCE-ROYALIST-LINK-ID]" name="Royalist">
+      <categoryLinks>
+        <categoryLink targetId="[ALLEGIANCE-LINK-ID]"/>
+	  </categoryLinks>
+    </selectionEntry>
+    <selectionEntry id="[ALLEGIANCE-TRAITOR-LINK-ID]" name="Traitor">
+      <categoryLinks>
+        <categoryLink targetId="[ALLEGIANCE-LINK-ID]"/>
+	  </categoryLinks>
+    </selectionEntry>
+	
+	<!-- Strats here -->
+	
+	<selectionEntry id="[STRAT-A]" name="[MY STRAT NAME]">
+	  <modifiers>
+	    <modifier>
+		  <conditions>
+		    <condition childId="[ALLEGIANCE-ROYALIST-LINK-ID]"/>
+		  </conditions>
+		</modifier>
+	  </modifiers>
+	  <rules>
+	    <rule name="[MY STRAT NAME]">
+		  <description>[THE RULES ON THE DESCRIPTION]</description>
+		</rule>
+	  </rules>
+	  <categoryLinks>
+	    <categoryLink targetId="[STRATAGEM-LINK-ID]"/>
+	  </categoryLinks>
+      <costs>
+        <cost name="Stratagem Points" value="2.0"/>
+      </costs>
+	</selectionEntry>
+	
+	<!-- other Stratagems -->
+	
+  </sharedSelectionEntries>
+ </gameSystem>
